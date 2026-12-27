@@ -10,8 +10,7 @@ class QueueStackPopFriendly {
         queue2.add(x);
 
         while (!queue1.isEmpty()) {
-            queue2.add(queue1.peek());
-            queue1.remove();
+            queue2.add(queue1.remove());
         }
 
         Queue<Integer> t = queue1;

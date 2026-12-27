@@ -14,8 +14,7 @@ class QueueStackPushFriendly {
             return;
 
         while (queue1.size() != 1) {
-            queue2.add(queue1.peek());
-            queue1.remove();
+            queue2.add(queue1.remove());
         }
         queue1.remove();
         Queue<Integer> temp = queue1;
